@@ -1,6 +1,8 @@
 ﻿#  Poker Assist - MentraOS Application
 
-A poker analysis app for MentraOS smart glasses that provides real-time hand analysis and strategic recommendations using AI.
+A poker analysis app for [MentraOS](https://github.com/Mentra-Community/MentraOS) smart glasses that provides real-time hand analysis and strategic recommendations using AI.
+
+Built during the Mentra Live Smart Glasses Hackathon hosted on July 12-13, 2025. 
 
 ## Features
 
@@ -30,7 +32,7 @@ ngrok http --url=your_ngrok_url 3000
 ```
 
 ### Developer Console Setup
-In the Mentral Developer Portal, edit your app settings: 
+In the [Mentra Developer Portal](https://console.mentra.glass/apps), edit your app settings: 
 - Add your_ngrok_url to the Server URL field
 - Add your_ngrok_url/webview to the Webview URL
 - Add the microphone permission to the Required Permissions section
