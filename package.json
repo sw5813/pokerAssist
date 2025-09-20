@@ -1,0 +1,25 @@
+{
+  "name": "poker-app",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^24.0.10",
+    "tsx": "^4.20.3",
+    "@types/ejs": "^3.1.5",
+    "@types/express": "^5.0.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "bun run dist/index.js",
+    "dev": "bun --watch src/index.ts"
+  },
+  "dependencies": {
+    "@mentra/sdk": "^2.1.2",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}
